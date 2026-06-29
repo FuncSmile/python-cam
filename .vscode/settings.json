@@ -1,0 +1,11 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/creative_cam/bin/python",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/creative_cam/lib/python3.12/site-packages"
+  ],
+  "python.terminal.activateEnvironment": true,
+  "pylint.interpreter": ["${workspaceFolder}/creative_cam/bin/python"],
+  "pylint.args": [
+    "--disable=too-many-instance-attributes,too-many-locals,missing-function-docstring"
+  ]
+}
